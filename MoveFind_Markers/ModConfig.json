@@ -1,0 +1,21 @@
+{
+  "ModId": "MoveFind_Markers",
+  "ModName": "MoveFind Markers",
+  "ModAuthor": "dicene",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Displays MoveFind Item locations on the battlefield",
+  "ModDll": "MoveFind_Markers.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/MoveFind_Markers.dll",
+  "ModR2RManagedDll64": "x64/MoveFind_Markers.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "MoveFind_Markers.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [ "reloaded.sharedlib.hooks" ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [ "fft_enhanced.exe", "fft_enhanced - 1.2.0.exe" ],
+  "ProjectUrl": ""
+}
